@@ -50,6 +50,14 @@ Drive it from a spare flight-controller LED pad (Betaflight and ArduPilot both s
 
 <img src="docs/schematic_drone-strobe-light.png" alt="Schematic" width="100%"/>
 
+## Status
+
+- [x] Schematic
+- [x] PCB layout and routing
+- [x] Gerbers + BOM
+- [ ] Assembled board photos
+- [ ] Tested on a flight controller's LED pad (Betaflight / ArduPilot)
+
 ## Notes
 
 - The DRC flags small silkscreen text (0.3 mm reference labels). It's cosmetic, and most fabs print it fine. Bump the text size if yours complains.
