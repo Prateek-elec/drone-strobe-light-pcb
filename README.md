@@ -63,6 +63,16 @@ Drive it from a spare flight-controller LED pad (Betaflight and ArduPilot both s
 - The DRC flags small silkscreen text (0.3 mm reference labels). It's cosmetic, and most fabs print it fine. Bump the text size if yours complains.
 - Check the BOM against your supplier before ordering.
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/elrs-receiver-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/elrs-receiver-pcb/main/docs/banner.png" alt="ExpressLRS receiver"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/elrs-receiver-pcb">ExpressLRS receiver</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller"><img src="https://raw.githubusercontent.com/Prateek-elec/esp32-drone-flight-controller/main/docs/banner.png" alt="ESP32 micro-drone"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/esp32-drone-flight-controller">ESP32 micro-drone</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
@@ -73,6 +83,8 @@ Drive it from a spare flight-controller LED pad (Betaflight and ArduPilot both s
 
 **If this helped your night build, drop a ⭐**
 
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=Drone%20strobe%20light%2C%20open%20source%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fdrone-strobe-light-pcb)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fdrone-strobe-light-pcb)
 [![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
 
 </div>
