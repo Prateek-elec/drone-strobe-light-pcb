@@ -16,6 +16,12 @@ Five addressable WS2812B LEDs on a 44.8 × 8.2 mm board, with surge protection o
 
 ---
 
+<p align="center">
+[![View PCB in browser](https://img.shields.io/badge/View_PCB-in_browser-6E40C9?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/drone-strobe-light-pcb/blob/main/drone-strobe-light.kicad_pcb)
+[![View schematic](https://img.shields.io/badge/View-schematic-0E7490?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/drone-strobe-light-pcb/blob/main/drone-strobe-light.kicad_sch)
+[![Download Gerbers](https://img.shields.io/badge/Download-Gerbers_v1.0-22C55E?style=for-the-badge&logo=github)](https://github.com/Prateek-elec/drone-strobe-light-pcb/releases/tag/v1.0)
+</p>
+
 ## The board
 
 <table>
