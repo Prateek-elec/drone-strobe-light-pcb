@@ -63,6 +63,25 @@ Drive it from a spare flight-controller LED pad (Betaflight and ArduPilot both s
 - The DRC flags small silkscreen text (0.3 mm reference labels). It's cosmetic, and most fabs print it fine. Bump the text size if yours complains.
 - Check the BOM against your supplier before ordering.
 
+## Applications
+
+- Night flying orientation lights for quads and wings
+- Anti-collision strobe for visibility
+- Status LEDs driven by ArduPilot or Betaflight LED strip output
+
+## FAQ
+
+<details><summary><b>How is it driven?</b></summary>
+
+WS2812B LEDs take one data line, so a flight controller LED-strip output or any microcontroller can drive them.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **drone strobe PCB** · **WS2812B drone light** · **FPV LED board** · **UAV anti-collision light** · **drone navigation lights**.
+
+
 ## More projects
 
 <table>
